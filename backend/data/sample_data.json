@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-07-29T09:00:00Z",
+  "source": "Hackathon demonstration dataset",
+  "forecast": [
+    {
+      "district": "Garissa",
+      "hazard_type": "flood",
+      "hazard_magnitude": 8.8,
+      "rate_of_change": 3.2,
+      "prior_food_security": 3
+    },
+    {
+      "district": "Mandera",
+      "hazard_type": "drought",
+      "hazard_magnitude": 7.4,
+      "rate_of_change": -2.7,
+      "prior_food_security": 4
+    },
+    {
+      "district": "Kapoeta",
+      "hazard_type": "storm",
+      "hazard_magnitude": 5.9,
+      "rate_of_change": 2.1,
+      "prior_food_security": 3
+    }
+  ]
+}
+

@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: "DM Sans", system-ui, sans-serif;
+    background: #f4f6f3;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Manrope", "DM Sans", system-ui, sans-serif;
+    letter-spacing: 0;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid rgba(39, 123, 115, 0.35);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .section-heading {
+    @apply text-base font-bold text-ink;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase text-stone-500;
+  }
+
+  .button-primary {
+    @apply inline-flex h-10 items-center justify-center gap-2 bg-forest px-4 text-sm font-bold text-white transition hover:bg-[#103d32] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .button-secondary {
+    @apply inline-flex h-10 items-center justify-center gap-2 border border-line bg-white px-4 text-sm font-bold text-stone-700 transition hover:bg-stone-50;
+  }
+
+  .icon-button {
+    @apply flex h-9 w-9 items-center justify-center border border-line text-stone-600 hover:bg-stone-50;
+  }
+
+  .field-label {
+    @apply grid gap-1.5 text-xs font-bold text-stone-600;
+  }
+
+  .field-input {
+    @apply w-full border border-line bg-white px-3 py-2.5 text-sm font-normal text-ink outline-none transition focus:border-calm focus:ring-2 focus:ring-calm/10;
+  }
+
+  .data-panel {
+    @apply border border-line bg-white shadow-panel;
+  }
+}
+
+.leaflet-container {
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+.leaflet-control-zoom a {
+  border-radius: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
